@@ -103,6 +103,7 @@ def verificarValidades(listaProdutos, historicoAlertas, dataHoje):
             print("Validade: " + dataFormatada + " | Dias restantes: " + str(diasRestantes) + " | Status: " + statusAtual)
             print("Ação: " + acaoRecomendada)
 
+
 print("-" * 30 + "CONTROLE DE VALIDADE DE PRODUTOS" + "-" * 30)
 
 listaProdutos = []
