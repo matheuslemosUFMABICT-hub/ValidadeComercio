@@ -1,4 +1,4 @@
-# ValidadeComercio
+# Sistema de Validade para Comércios
 
 Tema: Comercio
 Componentes: 
