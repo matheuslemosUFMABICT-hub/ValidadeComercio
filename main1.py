@@ -1,9 +1,3 @@
-from datetime import date
-from cadastro import cadastrarProduto
-from validades import verificarValidades
-from busca import buscarProduto
-from atualizar_remover import atualizarOuRemoverProduto
-from resumo import resumoEstoque
 from datetime import datetime
 
 #Cadatro Produtos
@@ -139,7 +133,7 @@ print("-" * 30 + "CONTROLE DE VALIDADE DE PRODUTOS" + "-" * 30)
 
 listaProdutos = []
 historicoAlertas = []
-dataHoje = date.today()
+dataHoje = datetime.today()
 
 menuPrincipal = "\nSELECIONE UMA OPÇÃO:\n1- CADASTRAR PRODUTO\n2- VERIFICAR VALIDADES\n3- BUSCAR PRODUTO\n4- ATUALIZAR OU REMOVER PRODUTO\n5- RESUMO DO ESTOQUE\n6- SAIR\n"
 opcaoMenu = input("\nOLÁ! SEJA BEM-VINDO AO SISTEMA!\n" + menuPrincipal)
