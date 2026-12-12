@@ -1,6 +1,6 @@
 # Sistema de Validade para Comércios
 
-Tema: Comercio
+Tema: Comércio
 Componentes: 
 1. Gabriel Cardozo Conceição
 2. João Gabriel Souza Garcia
@@ -11,13 +11,16 @@ Componentes:
 
 1) Etapa
 Qual problema será resolvido?
+
 O prejuízo financeiro e o desperdício de mercadorias em pequenos e médios comércios (mercearias, padarias, farmácias, minimercados) causados pela perda do prazo de validade dos produtos em estoque, além do risco à saúde do consumidor e multas sanitárias caso um item vencido seja vendido
 
 Quem será beneficiado?
+
 Comerciantes e gestores de estoque: Reduzem perdas financeiras, evitam multas da vigilância sanitária e conseguem criar promoções ("queima de estoque") antes que o produto vença.
 Consumidores: Ganham segurança alimentar e acesso a produtos com descontos próximos ao vencimento
 
-como a contribuição pode contribuir?
+Como a contribuição pode contribuir?
+
 Automatizando o controle manual (que geralmente é feito em cadernos ou planilhas estáticas). O sistema calcula automaticamente a diferença entre a data atual e a data de validade, classifica os produtos por nível de urgência e emite alertas antecipados para tomada de decisão.
 
 2) Etapa
