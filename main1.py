@@ -4,7 +4,7 @@ from validades import verificarValidades
 from busca import buscarProduto
 from atualizar_remover import atualizarOuRemoverProduto
 from resumo import resumoEstoque
-
+#teste 
 print("-" * 30 + "CONTROLE DE VALIDADE DE PRODUTOS" + "-" * 30)
 
 listaProdutos = []
