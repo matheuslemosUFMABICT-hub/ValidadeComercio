@@ -45,6 +45,7 @@ def resumoEstoque(listaProdutos, dataHoje):
 
 
 #Principal
+
 print("-" * 30 + "CONTROLE DE VALIDADE DE PRODUTOS" + "-" * 30)
 
 listaProdutos = []
