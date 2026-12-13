@@ -137,7 +137,43 @@ def atualizarOuRemoverProduto(listaProdutos):
 
 
 #Validades
+def verificarValidades(listaProdutos, historicoAlertas, dataHoje):
+    print("-" * 30 + "VERIFICAÇÃO DE VALIDADES" + "-" * 30)
+    historicoAlertas.clear()
 
+    if(len(listaProdutos) == 0):
+        print("\nNenhum produto cadastrado")
+    else:
+        for produto in listaProdutos:
+            # Ponto de revisão: testar quando produto["validade"] é anterior, igual ou posterior a dataHoje
+            diasRestantes = (produto["validade"] - dataHoje).days
+
+            if(diasRestantes < 0):
+                statusAtual = "VENCIDO"
+                acaoRecomendada = "Alerta Crítico: Descartar!"
+            elif(diasRestantes <= 7):
+                statusAtual = "CRÍTICO"
+                acaoRecomendada = "Criar Promoção!"
+            elif(diasRestantes <= 30):
+                statusAtual = "ATENÇÃO"
+                acaoRecomendada = "Priorizar reposição"
+            else:
+                statusAtual = "OK"
+                acaoRecomendada = "Dentro do prazo"
+
+            registroAlerta = {
+                "nome": produto["nome"],
+                "quantidade": produto["quantidade"],
+                "dias": diasRestantes,
+                "status": statusAtual,
+                "acao": acaoRecomendada
+            }
+            historicoAlertas.append(registroAlerta)
+
+            dataFormatada = produto["validade"].strftime("%d/%m/%Y")
+            print("\nProduto: " + produto["nome"] + " | Cat: " + produto["categoria"] + " | Qtd: " + str(produto["quantidade"]))
+            print("Validade: " + dataFormatada + " | Dias restantes: " + str(diasRestantes) + " | Status: " + statusAtual)
+            print("Ação: " + acaoRecomendada)
 
 
 #Resumo
