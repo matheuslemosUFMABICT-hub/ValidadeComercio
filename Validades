@@ -1,3 +1,4 @@
+#Validades
 def verificarValidades(listaProdutos, historicoAlertas, dataHoje):
     print("-" * 30 + "VERIFICAÇÃO DE VALIDADES" + "-" * 30)
     historicoAlertas.clear()
