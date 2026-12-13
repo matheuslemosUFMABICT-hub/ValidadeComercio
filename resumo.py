@@ -1,3 +1,4 @@
+#Resumo
 def resumoEstoque(listaProdutos, dataHoje):
     print("-" * 30 + "RESUMO DO ESTOQUE" + "-" * 30)
     if(len(listaProdutos) == 0):
@@ -24,5 +25,5 @@ def resumoEstoque(listaProdutos, dataHoje):
 
         print("\nTotal de produtos cadastrados: " + str(len(listaProdutos)))
         print("Total de unidades em estoque: " + str(totalUnidades))
-        # Ponto de revisão: conferir se soma de itens bate com totalUnidades ou só com total de produtos
+        
         print("VENCIDOS: " + str(qtdVencidos) + " | CRÍTICOS: " + str(qtdCriticos) + " | ATENÇÃO: " + str(qtdAtencao) + " | OK: " + str(qtdOk))
