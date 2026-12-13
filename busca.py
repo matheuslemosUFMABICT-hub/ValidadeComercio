@@ -1,9 +1,12 @@
+#Buscar Produto
 def buscarProduto(listaProdutos, dataHoje):
     print("-" * 30 + "BUSCAR PRODUTO" + "-" * 30)
     if(len(listaProdutos) == 0):
         print("\nNenhum produto cadastrado para buscar.")
     else:
         termoBusca = input("\nDIGITE O NOME DO PRODUTO PARA BUSCAR: ").strip().lower()
+        while(termoBusca == ""):
+            termoBusca = input("TERMO INVÁLIDO! DIGITE O NOME DO PRODUTO PARA BUSCAR: ").strip().lower()
         encontrados = []
 
         for produto in listaProdutos:
